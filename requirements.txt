@@ -1,0 +1,6 @@
+# ADK dependencies
+google-cloud-aiplatform>=1.36.0
+
+# Supabase client
+supabase
+python-dotenv
